@@ -1,4 +1,4 @@
-// Roll Call offline cache: app shell is cached on first visit, then served offline.
+// Lectern Attendance offline cache (if it is cleared, Lectern’s main offline copy also holds these files): app shell is cached on first visit, then served offline.
 const CACHE = "lectern-rollcall-v1";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "vendor/qrcode.js", "vendor/html5-qrcode.min.js",
   "vendor/xlsx.full.min.js", "vendor/jszip.min.js", "vendor/pdf.min.js", "vendor/pdf.worker.min.js"];

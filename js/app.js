@@ -135,6 +135,9 @@ async function start() {
   syncBadge(); onSync(syncBadge); onAuth(syncBadge); window.addEventListener('lectern-sync', syncBadge);
   if (connected()) startSync(); else window.addEventListener('lectern-connected', () => startSync());
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    // Put back Lectern’s offline copy if another app on this site cleared it.
+    const heal = () => navigator.onLine && navigator.serviceWorker.ready.then(r => r.active?.postMessage('heal')).catch(() => {});
+    heal(); window.addEventListener('online', heal);
     // When a new version takes over, reload once so the teacher sees it straight away.
     const hadController = !!navigator.serviceWorker.controller;
     let reloaded = false;
