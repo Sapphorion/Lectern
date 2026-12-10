@@ -935,7 +935,7 @@ p.bad, td.bad { color: var(--margin); font-weight: 700; }
 .page-head h1 { margin-bottom: .15rem; }
 
 /* ---------- Today ---------- */
-/* Today, laid out like Skool Huis: greeting, quick buttons, main column + side boxes */
+/* Today: greeting, quick buttons, main column + side boxes */
 .today-page { max-width: 1180px; }
 .today-top h1 { margin: 0; }
 .today-top .lede-small { margin: .2rem 0 0; color: var(--ink-2); font-size: 1.02rem; }
@@ -1306,7 +1306,7 @@ dialog.modal.welcome .modal-body { padding: 1.75rem 1.75rem 1.5rem; display: gri
 .wc-ic { width: 2.8rem; height: 2.8rem; border-radius: 10px; background: var(--chalk); color: var(--marker); display: grid; place-items: center; }
 .btn.big { padding: .8rem 1.2rem; font-size: 1.05rem; justify-content: center; }
 
-/* ---------- Attendance (Roll Call) ---------- */
+/* ---------- Attendance ---------- */
 .att-wrap { margin: -1.5rem -2rem -4rem; height: 100vh; }
 .att-frame { width: 100%; height: 100%; border: 0; display: block; background: var(--paper); }
 :root[data-menu="top"] .att-wrap { height: calc(100vh - var(--top-gap, 3.5rem)); }

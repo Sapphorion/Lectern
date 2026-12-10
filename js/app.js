@@ -122,7 +122,7 @@ async function start() {
   onChange(what => { if (current?.live?.includes(what)) route(); });
   applyEdition(); buildNav();
   window.addEventListener('lectern-edition', () => { applyEdition(); buildNav(); route(); });
-  window.addEventListener('storage', e => { if (e.key === 'lectern.rollcall.v1') emit('attendance'); }); // registers changed in Attendance
+  window.addEventListener('storage', e => { if (e.key === 'lectern.attendance.v1') emit('attendance'); }); // registers changed in Attendance
   route();
   // Lectern is always the university edition.
   if (state.settings.edition !== 'uni') saveSettings({ edition: 'uni' });

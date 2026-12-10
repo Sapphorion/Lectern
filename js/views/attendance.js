@@ -1,4 +1,4 @@
-// Attendance: Roll Call (student card scanning, rotating lecture QR, registers and records) inside Lectern.
+// Attendance (student card scanning, rotating lecture QR, registers and records) inside Lectern.
 // It keeps its registers in this site's storage; Lectern includes them in backups and in your account.
 import { h } from '../ui.js';
 

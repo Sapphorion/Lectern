@@ -342,7 +342,7 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
 <script>
 "use strict";
 /* ---------- storage ---------- */
-const KEY = "lectern.rollcall.v1";
+const KEY = "lectern.attendance.v1";
 const DEF = { registers: [], sessions: [], settings: { rotate: 30, grace: 5, low: 75 }, active: null, seeded: false };
 let S;
 function load(){ try{ S = JSON.parse(localStorage.getItem(KEY)) || null; }catch(e){ S = null; } if(!S) S = structuredClone(DEF); S.settings = Object.assign({}, DEF.settings, S.settings||{}); }
@@ -701,9 +701,9 @@ function student(j){
   $("#student").hidden=false;
   const [code,tok,w] = j.split("."); if(!code||!tok||!w){ $("#stuBad").hidden=false; $("#stuForm").hidden=true; return; }
   $("#stuCode").textContent=code;
-  let saved=""; try{ saved=localStorage.getItem("lectern.rollcall.me")||""; }catch(e){} $("#stuNum").value=saved;
+  let saved=""; try{ saved=localStorage.getItem("lectern.attendance.me")||""; }catch(e){} $("#stuNum").value=saved;
   const go=()=>{ const num=norm($("#stuNum").value); if(digits(num).length<4){ toast("Type your full student number"); return; }
-    try{ localStorage.setItem("lectern.rollcall.me",num); }catch(e){}
+    try{ localStorage.setItem("lectern.attendance.me",num); }catch(e){}
     $("#stuQr").innerHTML=qrSvg(["RC1",code,tok,w,num].join("|")); $("#stuNumShow").textContent=num; $("#stuForm").hidden=true; $("#stuShow").hidden=false;
   };
   $("#stuGo").onclick=go; $("#stuNum").onkeydown=e=>{ if(e.key==="Enter") go(); };

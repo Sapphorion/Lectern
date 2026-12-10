@@ -1,9 +1,9 @@
 // Lectern Attendance offline cache (if it is cleared, Lectern’s main offline copy also holds these files): app shell is cached on first visit, then served offline.
-const CACHE = "lectern-rollcall-v1";
+const CACHE = "lectern-attendance-v1";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "vendor/qrcode.js", "vendor/html5-qrcode.min.js",
   "vendor/xlsx.full.min.js", "vendor/jszip.min.js", "vendor/pdf.min.js", "vendor/pdf.worker.min.js"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
-self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith("lectern-rollcall-") && n !== CACHE).map(n => caches.delete(n))))); self.clients.claim(); });
+self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith("lectern-attendance-") && n !== CACHE).map(n => caches.delete(n))))); self.clients.claim(); });
 self.addEventListener("fetch", e => {
   if (e.request.method !== "GET") return;
   const url = new URL(e.request.url);

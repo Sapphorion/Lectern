@@ -1,7 +1,7 @@
 // Offline support (only Lectern's own caches are touched: other apps on this site keep theirs):
 // every app file is cached on install, so Lectern opens with no internet.
 // Bump VERSION whenever you change any file so lecturers get the update.
-const VERSION = 'lectern-v2';
+const VERSION = 'lectern-v3';
 const FILES = [
   './',
   './attendance/index.html',
@@ -111,7 +111,7 @@ self.addEventListener('fetch', e => {
   );
 });
 
-// Another app on this site (e.g. Teacher’s Desk) may clear Lectern’s offline copy when it updates.
+// Another app on the same site may clear Lectern’s offline copy when it updates.
 // The page asks for a check every time Lectern opens online: anything missing is downloaded again.
 async function heal() {
   const c = await caches.open(VERSION);

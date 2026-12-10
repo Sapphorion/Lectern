@@ -1,4 +1,4 @@
-// Lectern is the university edition of Teacher’s Desk: it always speaks university (modules, lectures,
+// Lectern always speaks university (modules, lectures,
 // students, year of study) and asks the AI for university-level material.
 import { state } from './state.js';
 

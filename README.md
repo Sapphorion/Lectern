@@ -2,8 +2,6 @@
 
 A planning and attendance app for university lecturers. Plan lectures from your module outlines and timetable, keep an academic calendar and diary, make lecture notes, tests and slides, and take attendance with student cards. Works offline once it has been opened once.
 
-Lectern started as a copy of Teacher’s Desk (lecturer edition) with Roll Call built in. It is now a separate app with its own storage, its own offline cache and its own Google sign-in, so it can sit on the same site as Teacher’s Desk without the two touching each other’s data.
-
 ## What it does
 
 - **Planner**: week view with days and periods, a picker for any week of any term, drag course outline topics onto periods (or tap a topic, then a period), *Auto-plan week*, and *Tell the planner* in plain sentences (“Wednesday no lectures, Friday periods 5–7 graduation”). When lecture time is lost or comes back, lectures move automatically, with Undo.
@@ -22,7 +20,7 @@ Lectern started as a copy of Teacher’s Desk (lecturer edition) with Roll Call 
 
 ## Switching on Google sign-in (once)
 
-Lectern uses its own Firebase project, separate from Teacher’s Desk.
+Lectern uses its own Firebase project.
 
 1. [console.firebase.google.com](https://console.firebase.google.com) › Create a project, e.g. **Lectern**.
 2. Build › Authentication › Get started › Google › Enable.
@@ -53,4 +51,4 @@ The camera and the students’ check-in link only work on an `https://` address,
 
 - Bump `VERSION` in `sw.js` (`lectern-v1`, `lectern-v2`, …) whenever you change a file, so installed copies pick up the update. If you change Attendance, also bump `CACHE` in `attendance/sw.js`.
 - Night-mode overrides for fixed colours in `styles.css` are generated between the `night:auto` markers by `python3 tools/nightgen.py`.
-- Everything Lectern stores in the browser is named `lectern…` (IndexedDB `lectern`, `localStorage` keys `lectern.*`, caches `lectern-v*` and `lectern-rollcall-*`), so it never mixes with Teacher’s Desk on the same site.
+- Everything Lectern stores in the browser is named `lectern…` (IndexedDB `lectern`, `localStorage` keys `lectern.*`, caches `lectern-v*` and `lectern-attendance-*`), so it never mixes with other apps on the same site.
