@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#1E2B48"/>
+  <!-- slanted desk: front edge lower, back edge higher -->
+  <path d="M104 236 L408 236 L380 168 L132 168 Z" fill="#E9C46A"/>
+  <rect x="104" y="236" width="304" height="20" rx="4" fill="#C9A34E"/>
+  <!-- open book on the desk -->
+  <path d="M150 222 Q200 188 252 200 L252 178 Q206 168 166 180 Z" fill="#FAF6EC"/>
+  <path d="M362 222 Q312 188 260 200 L260 178 Q306 168 346 180 Z" fill="#FAF6EC"/>
+  <path d="M150 222 L166 180 Q206 168 252 178 L252 200 Q200 188 150 222 Z" fill="none"/>
+  <path d="M182 190 Q214 182 240 188 M176 202 Q212 192 240 198 M330 190 Q298 182 272 188 M336 202 Q300 192 272 198" stroke="#B8AD92" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- column -->
+  <path d="M226 256 L286 256 L276 392 L236 392 Z" fill="#E9C46A"/>
+  <!-- base -->
+  <rect x="160" y="388" width="192" height="30" rx="10" fill="#E9C46A"/>
+</svg>

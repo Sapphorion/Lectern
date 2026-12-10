@@ -1,0 +1,48 @@
+{
+  "name": "Lectern – for lecturers",
+  "short_name": "Lectern",
+  "description": "Plan lectures from your module outlines and timetable, make lecture notes, tests and slides, and take attendance with student cards. Works offline.",
+  "start_url": "./#planner",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1E2B48",
+  "theme_color": "#1E3B33",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./",
+  "orientation": "any",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "shortcuts": [
+    {
+      "name": "This week",
+      "url": "./#planner"
+    },
+    {
+      "name": "Attendance",
+      "url": "./#attendance"
+    },
+    {
+      "name": "Create",
+      "url": "./#create"
+    }
+  ]
+}
