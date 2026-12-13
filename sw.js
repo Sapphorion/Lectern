@@ -1,7 +1,7 @@
 // Offline support (only Lectern's own caches are touched: other apps on this site keep theirs):
 // every app file is cached on install, so Lectern opens with no internet.
 // Bump VERSION whenever you change any file so lecturers get the update.
-const VERSION = 'lectern-v4';
+const VERSION = 'lectern-v5';
 const FILES = [
   './',
   './attendance/index.html',

@@ -1,5 +1,5 @@
 {
-  "id": "./",
+  "id": "/Lectern/attendance/",
   "name": "Lectern Attendance",
   "short_name": "Attendance",
   "description": "Lecture attendance: scan student cards or a rotating class QR code. Works offline.",
